@@ -25,4 +25,4 @@ Dados, QA & Gestão:
 • Organização e entrega de projetos com Scrum e Kanban
 • Modelagem de dados, consultas SQL e elaboração de relatórios operacionais
 
-📫 Onde me encontrar
+
